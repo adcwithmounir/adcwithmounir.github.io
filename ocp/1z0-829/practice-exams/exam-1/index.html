@@ -1,0 +1,2672 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Free OCP Java 17 (1Z0-829) practice exam 1: 50 questions, 90 minutes, with your score by exam section and explained answers.">
+      
+      
+        <meta name="author" content="Mounir Sahrani">
+      
+      
+        <link rel="canonical" href="https://adcwithmounir.com/ocp/1z0-829/practice-exams/exam-1/">
+      
+      
+        <link rel="prev" href="../../">
+      
+      
+        <link rel="next" href="../exam-2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>OCP 1Z0-829: Practice Exam 1 - ADC with Mounir</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#practice-exam-1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="ADC with Mounir" class="md-header__button md-logo" aria-label="ADC with Mounir" data-md-component="logo">
+      
+  <img src="../../../../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <a class="md-ellipsis site-name" href="../../../..">ADC with Mounir</a>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              OCP 1Z0-829: Practice Exam 1
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/adcwithmounir" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    adcwithmounir
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../java-se/java-17/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Java 17
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../design-patterns/solid-principles-java/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  SOLID
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../design-patterns/clean-code-java/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Clean Code
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../spring/build-ai-apps-spring-ai/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Spring AI
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../ai/claude-for-developers/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Claude
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OCP Exam
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="ADC with Mounir" class="md-nav__button md-logo" aria-label="ADC with Mounir" data-md-component="logo">
+      
+  <img src="../../../../assets/logo.png" alt="logo">
+
+    </a>
+    ADC with Mounir
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/adcwithmounir" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    adcwithmounir
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../java-se/java-17/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Java 17
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../design-patterns/solid-principles-java/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SOLID
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../design-patterns/clean-code-java/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clean Code
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../spring/build-ai-apps-spring-ai/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spring AI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../ai/claude-for-developers/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claude
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCP Exam
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OCP Exam
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice exams
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Practice exams
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice Exam 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exam-2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice Exam 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exam-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice Exam 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exam-4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice Exam 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../sections/date-time-text-numeric-boolean/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    By exam section
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../objectives/primitives-wrappers-math-and-expressions/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    By exam objective
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+  
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    OCP Exam
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Practice exams
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+  
+  
+
+
+<h1 id="practice-exam-1">Practice Exam 1<a class="headerlink" href="#practice-exam-1" title="Permanent link">&para;</a></h1>
+<p><em>☕ Java 17 · 🎓 OCP 1Z0-829</em></p>
+<div class="exam">
+<script type="application/json">{"id": 1, "minutes": 90, "pass": 68, "sections": [{"title": "Handling date, time, text, numeric and boolean values", "url": "../../sections/date-time-text-numeric-boolean/"}, {"title": "Controlling Program Flow", "url": "../../sections/program-flow/"}, {"title": "Utilizing Java Object-Oriented Approach", "url": "../../sections/object-oriented-approach/"}, {"title": "Handling Exceptions", "url": "../../sections/exceptions/"}, {"title": "Working with Arrays and Collections", "url": "../../sections/arrays-and-collections/"}, {"title": "Working with Streams and Lambda expressions", "url": "../../sections/streams-and-lambdas/"}, {"title": "Packaging and deploying Java code and use the Java Platform Module System", "url": "../../sections/packaging-and-modules/"}, {"title": "Managing concurrent code execution", "url": "../../sections/concurrency/"}, {"title": "Using Java I/O API", "url": "../../sections/java-io/"}, {"title": "Accessing databases using JDBC", "url": "../../sections/jdbc/"}, {"title": "Implementing Localization", "url": "../../sections/localization/"}]}</script>
+<div class="exam-q" data-key="B" data-section="9">
+<p><strong>1.</strong> The file holds the text Hi. What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">try</span><span class="w"> </span><span class="p">(</span><span class="kd">var</span><span class="w"> </span><span class="n">in</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">FileInputStream</span><span class="p">(</span><span class="s">"hi.txt"</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="n">in</span><span class="p">.</span><span class="na">read</span><span class="p">();</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">((</span><span class="kt">char</span><span class="p">)</span><span class="w"> </span><span class="n">in</span><span class="p">.</span><span class="na">read</span><span class="p">());</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">in</span><span class="p">.</span><span class="na">read</span><span class="p">());</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>Hi</code></li>
+<li>B. <code>i-1</code></li>
+<li>C. <code>H105</code></li>
+<li>D. It throws an exception</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> The first <code>read()</code> takes the H and nobody uses it. The second gives i. The third finds nothing: -1, and no exception.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-14-file-stream-operations/03-how-data-flows-in-and-out-of-java/">How Data Flows in and out of Java</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="3">
+<p><strong>2.</strong> Which lines compile inside a class?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="mi">1</span><span class="p">:</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="mi">2</span><span class="p">:</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="nf">pause</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="mi">3</span><span class="p">:</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">rate</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="mi">4</span><span class="p">:</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="mi">5</span><span class="p">:</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">title</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">""</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Lines 1 and 3</li>
+<li>B. Lines 1, 3 and 4</li>
+<li>C. Line 1 only</li>
+<li>D. Lines 1, 2 and 3</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> Specifiers may come in any order before the return type, so lines 1 and 3 compile. Line 2 puts <code>final</code> after <code>void</code>, line 4 uses <code>default</code>, which is not an access modifier in a class, and line 5 has two return types.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-05-functions-parameters/01-building-a-java-method-piece-by-piece/">Building a Java Method Piece by Piece</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="10">
+<p><strong>3.</strong> The table has 3 movies: Dune, Up, Heat. How many rows change?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1">// 1</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">UPDATE</span><span class="w"> </span><span class="n">movies</span><span class="w"> </span><span class="n">SET</span><span class="w"> </span><span class="n">rating</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">7.0</span><span class="w"> </span><span class="n">WHERE</span><span class="w"> </span><span class="n">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="err">'</span><span class="n">Jaws</span><span class="err">'</span><span class="p">;</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1">// 2</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">update</span><span class="w"> </span><span class="n">movies</span><span class="w"> </span><span class="n">set</span><span class="w"> </span><span class="n">rating</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">7.0</span><span class="p">;</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>0, then 3</code></li>
+<li>B. 0, then an error</li>
+<li>C. An error, then 3</li>
+<li>D. <code>1, then 3</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> No movie is called Jaws, so zero rows change. The second one has no WHERE: all 3 rows. Lower case is fine.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-15-database-connectivity/01-where-your-app-keeps-its-data/">Where Your App Keeps Its Data</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="7">
+<p><strong>4.</strong> <code>Movie.class</code> exists and has a valid <code>main</code> method. What happens with <code>java Movie.class</code>?</p>
+<div class="exam-options">
+<ul>
+<li>A. The program runs</li>
+<li>B. Compilation error</li>
+<li>C. Error: <code>java</code> expects a class name, without <code>.class</code></li>
+<li>D. The JVM ignores the extension and runs the program</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> <code>java</code> looks for a class literally named <code>Movie.class</code>, which doesn't exist, so the launcher fails to find or load it. It isn't a compilation error: <code>javac</code> isn't involved. The right command is <code>java Movie</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-01-java-fundamentals/01-how-java-works/">How Java Works Under the Hood</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="D" data-section="6">
+<p><strong>5.</strong> Which lambda fills the blank so the code compiles?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">interface</span> <span class="nc">ContentFilter</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="n">Movie</span><span class="w"> </span><span class="n">movie</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">ContentFilter</span><span class="w"> </span><span class="n">newReleases</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">____________________</span><span class="p">;</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>m -&gt; { m.isNew() }</code></li>
+<li>B. <code>(Movie m) -&gt; return m.isNew();</code></li>
+<li>C. <code>Movie m -&gt; m.isNew()</code></li>
+<li>D. <code>(var m) -&gt; { return m.isNew(); }</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>D.</strong> <code>var</code> in parentheses, a block with <code>return</code> and <code>;</code>. A has braces without <code>return</code> or <code>;</code>, B uses <code>return</code> without braces, C declares a type without parentheses.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-08-functional-programming/">Part 8 · Functional Programming</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="3">
+<p><strong>6.</strong> With <code>Content x = new Movie();</code>, what does <code>x.label + x.kind() + x.type()</code> give?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">class</span> <span class="nc">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"content"</span><span class="p">;</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="kd">static</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">kind</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"C"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="n">String</span><span class="w"> </span><span class="nf">type</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"c"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="kd">class</span> <span class="nc">Movie</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"movie"</span><span class="p">;</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="kd">static</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">kind</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"M"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="n">String</span><span class="w"> </span><span class="nf">type</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"m"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>contentCm</code></li>
+<li>B. <code>movieMm</code></li>
+<li>C. <code>contentMm</code></li>
+<li>D. <code>movieCm</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> The field and the static method are hidden, so the variable's type (<code>Content</code>) decides: <code>content</code>, <code>C</code>. <code>type()</code> is overridden, so the real object (<code>Movie</code>) decides: <code>m</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-06-object-oriented-basics/05-rewriting-what-your-parent-class-does/">Rewriting What Your Parent Class Does</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="6">
+<p><strong>7.</strong> What is the result?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">Stream</span><span class="o">&lt;</span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">empty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Stream</span><span class="p">.</span><span class="na">empty</span><span class="p">();</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">Stream</span><span class="o">&lt;</span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">one</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Stream</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">empty</span><span class="p">.</span><span class="na">reduce</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="p">);</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">one</span><span class="p">.</span><span class="na">reduce</span><span class="p">((</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="p">));</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>1 4</code></li>
+<li>B. <code>1 Optional[4]</code></li>
+<li>C. <code>0 Optional[4]</code></li>
+<li>D. <code>Optional.empty 4</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> With an identity, <code>reduce</code> on an empty stream returns the identity, <code>1</code>. Without one, it returns an <code>Optional</code>: the single element gives <code>Optional[4]</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-10-data-processing-pipelines/02-building-your-first-stream-pipelines/">Building Your First Stream Pipelines</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="3">
+<p><strong>8.</strong> What is the result of compiling Catalog.java?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="mi">1</span><span class="p">:</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="kd">sealed</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Catalog</span><span class="w"> </span><span class="kd">permits</span><span class="w"> </span><span class="n">Entry</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="mi">2</span><span class="p">:</span><span class="w">     </span><span class="kd">final</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Entry</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Catalog</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="mi">3</span><span class="p">:</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. It compiles</li>
+<li>B. Line 1 does not compile</li>
+<li>C. Line 2 does not compile</li>
+<li>D. Lines 1 and 2 fail</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> In the header of <code>Catalog</code>, the simple name <code>Entry</code> is not in scope: write <code>Catalog.Entry</code>, or remove <code>permits</code>, since nested subclasses are found automatically. Line 2 is fine: <code>final</code> is one of the three allowed modifiers.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-07-interfaces-abstract-types/03-deciding-who-can-extend-your-class/">Deciding Who Can Extend Your Class</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="CD" data-section="9" data-several="data-several">
+<p><strong>9.</strong> Which two lines compile?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">File</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">File</span><span class="p">(</span><span class="s">"dune.mp4"</span><span class="p">);</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">Files</span><span class="p">.</span><span class="na">exists</span><span class="p">(</span><span class="n">f</span><span class="p">);</span><span class="w">                         </span><span class="c1">// A</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="n">Path</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Path</span><span class="p">(</span><span class="s">"dune.mp4"</span><span class="p">);</span><span class="w">           </span><span class="c1">// B</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="n">Path</span><span class="w"> </span><span class="n">q</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Paths</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">"movies"</span><span class="p">,</span><span class="w"> </span><span class="s">"up.mp4"</span><span class="p">);</span><span class="w">  </span><span class="c1">// C</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="n">f</span><span class="p">.</span><span class="na">toPath</span><span class="p">().</span><span class="na">toFile</span><span class="p">().</span><span class="na">exists</span><span class="p">();</span><span class="w">            </span><span class="c1">// D</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line A</li>
+<li>B. Line B</li>
+<li>C. Line C</li>
+<li>D. Line D</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C and D.</strong> <code>Files</code> needs a Path, and <code>Path</code> is an interface. <code>Paths.get()</code> takes several pieces, and you can convert as often as you want.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-14-file-stream-operations/01-telling-java-where-your-files-live/">Telling Java Where Your Files Live</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="D" data-section="11">
+<p><strong>10.</strong> What is the result of this code?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.time.LocalTime</span><span class="p">;</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.time.format.DateTimeFormatter</span><span class="p">;</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">        </span><span class="kd">var</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DateTimeFormatter</span><span class="p">.</span><span class="na">ofPattern</span><span class="p">(</span><span class="s">"HH:MM"</span><span class="p">);</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">LocalTime</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">18</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">).</span><span class="na">format</span><span class="p">(</span><span class="n">f</span><span class="p">));</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>18:30</code></li>
+<li>B. <code>06:30</code></li>
+<li>C. It does not compile</li>
+<li>D. An exception is thrown at runtime</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>D.</strong> <code>MM</code> is the month, and a <code>LocalTime</code> has no month: <code>UnsupportedTemporalTypeException</code>. The compiler doesn't check the patterns.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-11-error-handling-i18n/05-numbers-and-dates-your-users-can-read/">Java DecimalFormat and DateTimeFormatter, Explained Step by Step</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="D" data-section="2">
+<p><strong>11.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">String</span><span class="w"> </span><span class="n">plan</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"PRO"</span><span class="p">;</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="kd">var</span><span class="w"> </span><span class="n">screens</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">plan</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="s">"BASIC"</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="s">"PRO"</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kd">yield</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="p">};</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">screens</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>4</code></li>
+<li>B. <code>1</code></li>
+<li>C. Nothing</li>
+<li>D. Does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>D.</strong> The switch expression returns a value, so it must cover every possible value of <code>plan</code>. A <code>String</code> has endless values and there is no <code>default</code>. The <code>yield</code> and the semicolons are correct; with a <code>default</code> branch, the code would print <code>4</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-03-control-flow-conditionals/02-one-value-many-paths-with-switch/">One Value, Many Paths with switch</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="8">
+<p><strong>12.</strong> What does this code print?</p>
+<p>The imports are left out.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">stars</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">CopyOnWriteArrayList</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">List</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">));</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">stars</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">s</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="p">);</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">    </span><span class="n">stars</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="n">s</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="p">}</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">stars</span><span class="p">.</span><span class="na">size</span><span class="p">());</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>3 4 5 3</code></li>
+<li>B. <code>3 4 5 6</code></li>
+<li>C. It never stops</li>
+<li>D. An exception is thrown</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> The loop works on a photo of the list: 3 turns. Each <code>add</code> creates a new copy, so the final size is 6.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-13-multithreading-parallelism/04-collections-built-for-many-threads/">Java Concurrent Collections: ConcurrentHashMap and More</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="4">
+<p><strong>13.</strong> Which line does not compile? (The imports are present.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kd">class</span> <span class="nc">Player</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">IOException</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">                          </span><span class="c1">// line 1</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="kd">class</span> <span class="nc">TV</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">                                  </span><span class="c1">// line 2</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="kd">class</span> <span class="nc">Phone</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">FileNotFoundException</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">  </span><span class="c1">// line 3</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="kd">class</span> <span class="nc">Radio</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">Exception</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">              </span><span class="c1">// line 4</span>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="kd">class</span> <span class="nc">Web</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">IllegalStateException</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">    </span><span class="c1">// line 5</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 2</li>
+<li>B. Line 3</li>
+<li>C. Line 4</li>
+<li>D. Line 5</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> <code>Exception</code> is broader than <code>IOException</code>. Declaring nothing, a subclass of <code>IOException</code>, or an unchecked exception is allowed.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-11-error-handling-i18n/01-when-things-go-wrong-in-java/">When Things Go Wrong in Java</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="3">
+<p><strong>14.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">enum</span><span class="w"> </span><span class="n">Genre</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="n">DRAMA</span><span class="p">,</span><span class="w"> </span><span class="n">COMEDY</span><span class="p">;</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">    </span><span class="n">Genre</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"G"</span><span class="p">);</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"start "</span><span class="p">);</span>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="kd">var</span><span class="w"> </span><span class="n">g</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Genre</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="s">"COMEDY"</span><span class="p">);</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">g</span><span class="p">.</span><span class="na">ordinal</span><span class="p">());</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>start G 1</code></li>
+<li>B. <code>start GG 1</code></li>
+<li>C. <code>GGstart  1</code></li>
+<li>D. <code>start GG 2</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> The first use of the enum, here <code>valueOf()</code>, builds every value, so the constructor prints <code>G</code> twice (not A), and nothing happens before that first use (not C). <code>COMEDY</code> is at position 1 because ordinals start at 0 (not D).</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-07-interfaces-abstract-types/02-a-fixed-menu-of-choices-with-enums/">A Fixed Menu of Choices with Enums</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="BD" data-section="5" data-several="data-several">
+<p><strong>15.</strong> <code>Short</code> extends <code>Movie</code>, and <code>Movie</code> extends <code>Content</code>. Which declarations compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">List</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Movie</span><span class="o">&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">Content</span><span class="o">&gt;</span><span class="p">();</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="n">List</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">super</span><span class="w"> </span><span class="n">Movie</span><span class="o">&gt;</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">Content</span><span class="o">&gt;</span><span class="p">();</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">Content</span><span class="o">&gt;</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">Movie</span><span class="o">&gt;</span><span class="p">();</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="n">List</span><span class="o">&lt;?&gt;</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">Short</span><span class="o">&gt;</span><span class="p">();</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>a</code></li>
+<li>B. <code>b</code></li>
+<li>C. <code>c</code></li>
+<li>D. <code>d</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B and D.</strong> <code>? super Movie</code> accepts <code>Movie</code> or any supertype, and <code>Content</code> is one. <code>?</code> accepts any list. <code>a</code> fails because <code>Content</code> is not a subtype of <code>Movie</code>, and <code>c</code> fails because, without a wildcard, the type argument must match exactly.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-09-data-structures-type-safety/08-writing-code-that-works-with-any-type/">Writing Code That Works with Any Type</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="6">
+<p><strong>16.</strong> Which lambda is equivalent to <code>String::startsWith</code> here?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="n">BiPredicate</span><span class="o">&lt;</span><span class="n">String</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">match</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">String</span><span class="p">::</span><span class="n">startsWith</span><span class="p">;</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">match</span><span class="p">.</span><span class="na">test</span><span class="p">(</span><span class="s">"Stranger Things"</span><span class="p">,</span><span class="w"> </span><span class="s">"Str"</span><span class="p">));</span><span class="w">   </span><span class="c1">// true</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>(t, p) -&gt; t.startsWith(p)</code></li>
+<li>B. <code>(t, p) -&gt; p.startsWith(t)</code></li>
+<li>C. <code>t -&gt; t.startsWith(p)</code></li>
+<li>D. <code>(t, p) -&gt; String.startsWith(t, p)</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> The first parameter is the object the method runs on, the second is the argument. B swaps them, C has one parameter, D calls a static method that doesn't exist.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-08-functional-programming/">Part 8 · Functional Programming</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="5">
+<p><strong>17.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">Deque</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayDeque</span><span class="o">&lt;&gt;</span><span class="p">();</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="n">s</span><span class="p">.</span><span class="na">push</span><span class="p">(</span><span class="s">"Ep1"</span><span class="p">);</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="na">push</span><span class="p">(</span><span class="s">"Ep2"</span><span class="p">);</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="na">offer</span><span class="p">(</span><span class="s">"Ep3"</span><span class="p">);</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="n">s</span><span class="p">.</span><span class="na">pop</span><span class="p">();</span>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="na">peek</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="na">size</span><span class="p">());</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>Ep1 2</code></li>
+<li>B. <code>Ep3 2</code></li>
+<li>C. <code>Ep2 3</code></li>
+<li>D. <code>Ep1 3</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>push()</code> adds at the front and <code>offer()</code> at the back: <code>[Ep2, Ep1, Ep3]</code>. <code>pop()</code> removes <code>Ep2</code>, so <code>peek()</code> reads <code>Ep1</code> and two elements remain.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-09-data-structures-type-safety/04-lining-up-data-with-queues-and-stacks/">Lining Up Data with Queues and Stacks</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="1">
+<p><strong>18.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="kd">var</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">StringBuilder</span><span class="p">(</span><span class="s">"HD"</span><span class="p">);</span>
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="kd">var</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">StringBuilder</span><span class="p">(</span><span class="s">"HD"</span><span class="p">);</span>
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="kd">var</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">a</span><span class="p">.</span><span class="na">append</span><span class="p">(</span><span class="s">"R"</span><span class="p">);</span>
+<a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">((</span><span class="n">a</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">c</span><span class="p">)</span>
+<a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="w">    </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">a</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="n">b</span><span class="p">));</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>false true false</code></li>
+<li>B. <code>false true true</code></li>
+<li>C. <code>true true true</code></li>
+<li>D. <code>false false false</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>a</code> and <code>b</code> are two different objects. <code>append()</code> returns <code>a</code> itself, so <code>a == c</code>. <code>StringBuilder</code> doesn't override <code>equals()</code>, so <code>a.equals(b)</code> only checks the reference: <code>false</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-04-essential-java-libraries/03-telling-same-objects-from-equal-values/">Telling Same Objects from Equal Values</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AD" data-section="3" data-several="data-several">
+<p><strong>19.</strong> <code>Movie</code> extends <code>Content</code>. Which lines compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">Content</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Movie</span><span class="p">();</span><span class="w">                              </span><span class="c1">// line 1</span>
+<a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="n">Movie</span><span class="w"> </span><span class="n">movie</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Movie</span><span class="p">();</span><span class="w">                            </span><span class="c1">// line 2</span>
+<a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">m</span><span class="p">.</span><span class="na">minutes</span><span class="p">()</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">90</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w">     </span><span class="c1">// line 3</span>
+<a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">m</span><span class="p">.</span><span class="na">minutes</span><span class="p">()</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">90</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w">     </span><span class="c1">// line 4</span>
+<a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">movie</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">m</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w">                     </span><span class="c1">// line 5</span>
+<a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Movie</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w">                           </span><span class="c1">// line 6</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 3</li>
+<li>B. Line 4</li>
+<li>C. Line 5</li>
+<li>D. Line 6</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and D.</strong> On line 3, <code>m</code> is used only after <code>&amp;&amp;</code>, when <code>c</code> is a <code>Movie</code>. Line 6 has no pattern variable, so no subtype rule applies. On line 4, the right side of <code>||</code> runs when <code>c</code> is not a <code>Movie</code>: <code>m</code> is out of scope. Line 5 tests a <code>Movie</code> against <code>Movie</code>: not a strict subtype.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-03-control-flow-conditionals/01-choosing-a-path-with-if-else-and-pattern-matching/">Choosing a Path with if, else and Pattern Matching</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="1">
+<p><strong>20.</strong> What is the value of <code>seasons</code>?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">seasons</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="mi">10</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>1</code></li>
+<li>B. <code>9</code></li>
+<li>C. <code>4</code></li>
+<li>D. The code does not compile.</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> The parentheses first: 6. Then <code>/</code> and <code>*</code> share one level, left to right: <code>6 / 2</code> = 3, <code>3 * 3</code> = 9.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-02-expressions-computations/01-how-java-evaluates-an-expression/">How Java Evaluates an Expression</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="3">
+<p><strong>21.</strong> Which statement is true about this file?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="c1">// File: Content.java</span>
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Series</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="w">    </span><span class="n">String</span><span class="w"> </span><span class="n">title</span><span class="p">;</span>
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="p">}</span>
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="kd">class</span> <span class="nc">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. It compiles</li>
+<li>B. It fails: a file can hold only one class</li>
+<li>C. It fails: the file name doesn't match the public class</li>
+<li>D. It fails: <code>Content</code> is not public</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> The public class is <code>Series</code>, so the file must be <code>Series.java</code>. Two classes in one file are fine as long as only one is public, and non-public classes don't need <code>public</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-01-java-fundamentals/02-your-first-java-class/">Your First Java Class</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="3">
+<p><strong>22.</strong> At which line does the "Inception" object first become eligible for garbage collection?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="mi">1</span><span class="p">:</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Movie</span><span class="p">(</span><span class="s">"Inception"</span><span class="p">);</span>
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="mi">2</span><span class="p">:</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Movie</span><span class="p">(</span><span class="s">"Parasite"</span><span class="p">);</span>
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="mi">3</span><span class="p">:</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">a</span><span class="p">;</span>
+<a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a><span class="mi">4</span><span class="p">:</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a><span class="mi">5</span><span class="p">:</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+<a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a><span class="mi">6</span><span class="p">:</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 3</li>
+<li>B. Line 4</li>
+<li>C. Line 5</li>
+<li>D. Line 6</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> After line 3, <code>a</code> and <code>c</code> both reach "Inception". Line 4 moves <code>a</code> to "Parasite", but <code>c</code> still holds "Inception". Line 5 removes that last reference.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-01-java-fundamentals/10-destroying-objects/">Destroying Objects and Memory Management</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="3">
+<p><strong>23.</strong> <code>play()</code> is <code>protected</code> in <code>Content</code>, in the package <code>streaming.content</code>. Which calls compile?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="kn">package</span><span class="w"> </span><span class="nn">streaming.movies</span><span class="p">;</span>
+<a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>
+<a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">streaming.content.Content</span><span class="p">;</span>
+<a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>
+<a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Movie</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Content</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">test</span><span class="p">(</span><span class="n">Content</span><span class="w"> </span><span class="n">c</span><span class="p">,</span><span class="w"> </span><span class="n">Movie</span><span class="w"> </span><span class="n">m</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="w">        </span><span class="n">play</span><span class="p">();</span>
+<a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a><span class="w">        </span><span class="n">m</span><span class="p">.</span><span class="na">play</span><span class="p">();</span>
+<a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a><span class="w">        </span><span class="n">c</span><span class="p">.</span><span class="na">play</span><span class="p">();</span>
+<a id="__codelineno-21-10" name="__codelineno-21-10" href="#__codelineno-21-10"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-21-11" name="__codelineno-21-11" href="#__codelineno-21-11"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>play()</code> and <code>m.play()</code> only</li>
+<li>B. All three</li>
+<li>C. <code>play()</code> only</li>
+<li>D. None of them</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>play()</code> uses inheritance and <code>m</code> is a <code>Movie</code> reference, so both compile. <code>c</code> is a <code>Content</code> reference used from another package, so <code>c.play()</code> does not compile. B ignores the reference-type rule, C forgets that a <code>Movie</code> reference is allowed, and D forgets that a subclass inherits protected members.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-05-functions-parameters/04-locking-and-sharing-your-class-members/">Locking and Sharing Your Class Members</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="8">
+<p><strong>24.</strong> What does this code print?</p>
+<p>The imports are left out.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="kd">var</span><span class="w"> </span><span class="n">service</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Executors</span><span class="p">.</span><span class="na">newSingleThreadExecutor</span><span class="p">();</span>
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="n">Future</span><span class="o">&lt;?&gt;</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">service</span><span class="p">.</span><span class="na">submit</span><span class="p">(()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"Dune "</span><span class="p">));</span>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">f</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
+<a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a><span class="n">service</span><span class="p">.</span><span class="na">shutdown</span><span class="p">();</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Dune Dune</li>
+<li>B. <code>Dune null</code></li>
+<li>C. null Dune</li>
+<li>D. Dune, then an exception</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> The lambda returns nothing, so it's a Runnable. <code>get()</code> waits until the task is finished, then returns <code>null</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-13-multithreading-parallelism/02-let-java-manage-your-threads/">Java ExecutorService: Future, Callable and Scheduling</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="CD" data-section="2" data-several="data-several">
+<p><strong>25.</strong> Each line is tested on its own. Which lines compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="mi">1</span><span class="p">:</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">on</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="mi">2</span><span class="p">:</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">count</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">count</span><span class="o">--</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="mi">3</span><span class="p">:</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">count</span><span class="o">--</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">count</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a><span class="mi">4</span><span class="p">:</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">on</span><span class="p">)</span><span class="w"> </span><span class="n">on</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a><span class="mi">5</span><span class="p">:</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="n">count</span><span class="o">--</span><span class="p">;</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">count</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 2</li>
+<li>B. Line 3</li>
+<li>C. Line 4</li>
+<li>D. Line 5</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C and D.</strong> Line 4 has a <code>boolean</code> condition and a single statement without braces. Line 5 is a <code>do/while</code> with a single statement and its final semicolon. Line 2 does not compile because <code>count</code> is an <code>int</code>, and line 3 because the <code>;</code> after <code>while (count &gt; 0)</code> is missing.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-03-control-flow-conditionals/03-looping-until-the-condition-says-stop/">Looping Until the Condition Says Stop</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="D" data-section="5">
+<p><strong>26.</strong> What happens when this code runs?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="n">Set</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">titles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TreeSet</span><span class="o">&lt;&gt;</span><span class="p">();</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="n">titles</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="s">"Up"</span><span class="p">);</span><span class="w"> </span><span class="n">titles</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="s">"Dune"</span><span class="p">);</span>
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a><span class="n">titles</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="kc">null</span><span class="p">);</span>
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">titles</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>[Dune, Up]</code></li>
+<li>B. <code>[null, Dune, Up]</code></li>
+<li>C. <code>[Dune, Up, null]</code></li>
+<li>D. A <code>NullPointerException</code> is thrown.</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>D.</strong> The code compiles, because <code>null</code> is a valid <code>String</code> value. But a <code>TreeSet</code> compares each new element with the ones already there, and it can't compare <code>null</code>: the third <code>add()</code> throws at runtime.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-09-data-structures-type-safety/06-choosing-the-right-collection-for-the-job/">Choosing the Right Collection for the Job</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="3">
+<p><strong>27.</strong> What is printed by <code>new Movie();</code>?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="kd">class</span> <span class="nc">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">Content</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"C"</span><span class="p">);</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="kd">class</span> <span class="nc">Movie</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Content</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a><span class="w">    </span><span class="n">Movie</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">this</span><span class="p">(</span><span class="s">"M"</span><span class="p">);</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"1"</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a><span class="w">    </span><span class="n">Movie</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">s</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">s</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>M1</code></li>
+<li>B. <code>CM1</code></li>
+<li>C. <code>1MC</code></li>
+<li>D. <code>MC1</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>Movie()</code> calls <code>Movie(String)</code>, whose hidden <code>super()</code> prints <code>C</code> first. Then <code>M</code>, then back in <code>Movie()</code>, <code>1</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-06-object-oriented-basics/03-building-objects-the-right-way-with-constructors/">Building Objects the Right Way with Constructors</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="4">
+<p><strong>28.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a><span class="w">        </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">Integer</span><span class="p">.</span><span class="na">parseInt</span><span class="p">(</span><span class="s">"ten"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="p">);</span>
+<a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a><span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">IllegalArgumentException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"bad "</span><span class="p">);</span>
+<a id="__codelineno-26-7" name="__codelineno-26-7" href="#__codelineno-26-7"></a><span class="w">        </span><span class="p">}</span>
+<a id="__codelineno-26-8" name="__codelineno-26-8" href="#__codelineno-26-8"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"end"</span><span class="p">);</span>
+<a id="__codelineno-26-9" name="__codelineno-26-9" href="#__codelineno-26-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-26-10" name="__codelineno-26-10" href="#__codelineno-26-10"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>10 end</code></li>
+<li>B. <code>bad end</code></li>
+<li>C. <code>bad</code></li>
+<li>D. An uncaught exception</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>parseInt</code> throws a <code>NumberFormatException</code>, a subclass of <code>IllegalArgumentException</code>. The <code>catch</code> block runs, then the program continues.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-11-error-handling-i18n/02-the-exceptions-every-java-developer-meets/">Common Java Exceptions Every Developer Meets</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AD" data-section="4" data-several="data-several">
+<p><strong>29.</strong> This code does not compile. Which two changes, each on its own, fix it? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="kd">class</span> <span class="nc">LoginException</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Exception</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="kd">class</span> <span class="nc">App</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a><span class="w">    </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">login</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">LoginException</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">login</span><span class="p">();</span><span class="w"> </span><span class="p">}</span><span class="w">   </span><span class="c1">// ❌ does not compile</span>
+<a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>main</code> declares <code>throws LoginException</code></li>
+<li>B. <code>main</code> declares <code>throws RuntimeException</code></li>
+<li>C. <code>main</code> declares <code>throws Error</code></li>
+<li>D. <code>LoginException</code> extends <code>RuntimeException</code> instead</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and D.</strong> A declares the checked exception. D makes <code>LoginException</code> unchecked, so nobody has to handle or declare it. <code>RuntimeException</code> and <code>Error</code> are other branches of the family: they don't cover <code>LoginException</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-11-error-handling-i18n/01-when-things-go-wrong-in-java/">When Things Go Wrong in Java</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="7">
+<p><strong>30.</strong> The module <code>adc.player</code> requires <code>adc.catalog</code>. Which classes can it use?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="c1">// ❌ fragment</span>
+<a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="kd">module</span> <span class="nc">adc</span><span class="p">.</span><span class="na">catalog</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kd">exports</span><span class="w"> </span><span class="n">adc</span><span class="p">.</span><span class="na">catalog</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a>
+<a id="__codelineno-28-4" name="__codelineno-28-4" href="#__codelineno-28-4"></a><span class="c1">// adc.catalog.Movie              public class</span>
+<a id="__codelineno-28-5" name="__codelineno-28-5" href="#__codelineno-28-5"></a><span class="c1">// adc.catalog.Draft              package access</span>
+<a id="__codelineno-28-6" name="__codelineno-28-6" href="#__codelineno-28-6"></a><span class="c1">// adc.catalog.internal.Formula   public class</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>Movie</code> only</li>
+<li>B. <code>Movie</code> and <code>Formula</code></li>
+<li>C. <code>Movie</code> and <code>Draft</code></li>
+<li>D. All three</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> The class must be public, and its package must be exported. Exporting <code>adc.catalog</code> doesn't export <code>adc.catalog.internal</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-12-java-module-system/01-why-java-needed-modules/">Java Modules Explained: Why Java Got the Module System</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="8">
+<p><strong>31.</strong> What is the result of this code?</p>
+<p><code>pause(ms)</code> is a small method that calls <code>Thread.sleep(ms)</code> and catches the exception.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"A"</span><span class="p">);</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="k">new</span><span class="w"> </span><span class="n">Thread</span><span class="p">(()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"B"</span><span class="p">)).</span><span class="na">run</span><span class="p">();</span>
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"C"</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Always ABC</li>
+<li>B. ABC or ACB</li>
+<li>C. Always ACB</li>
+<li>D. It does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>run()</code> does not start a thread. The main thread prints A, then B, then C, in this order, every time.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-13-multithreading-parallelism/01-doing-several-things-at-once/">Java Threads Basics: Start, Sleep and Interrupt</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="1">
+<p><strong>32.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="kd">var</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LocalDate</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">2024</span><span class="p">,</span><span class="w"> </span><span class="n">Month</span><span class="p">.</span><span class="na">JANUARY</span><span class="p">,</span><span class="w"> </span><span class="mi">31</span><span class="p">);</span>
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="n">d</span><span class="p">.</span><span class="na">plusDays</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">d</span><span class="p">.</span><span class="na">plusMonths</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">d</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. 2024-02-29</li>
+<li>B. 2024-03-01</li>
+<li>C. 2024-02-28</li>
+<li>D. A DateTimeException</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>plusDays(1)</code> returns a new date that is ignored, so <code>d</code> is still January 31. <code>plusMonths(1)</code> is assigned; February has no 31st, so Java stops at the last day of the month, and 2024 is a leap year: February 29.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-04-essential-java-libraries/06-mastering-dates-times-and-time-zones/">Mastering Dates, Times and Time Zones</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="5">
+<p><strong>33.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ratings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;&gt;</span><span class="p">();</span>
+<a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="n">ratings</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="mi">4</span><span class="p">);</span><span class="w"> </span><span class="n">ratings</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span><span class="w"> </span><span class="n">ratings</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="mi">7</span><span class="p">);</span>
+<a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a><span class="n">ratings</span><span class="p">.</span><span class="na">remove</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span>
+<a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a><span class="n">ratings</span><span class="p">.</span><span class="na">remove</span><span class="p">(</span><span class="n">Integer</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="mi">4</span><span class="p">));</span>
+<a id="__codelineno-31-5" name="__codelineno-31-5" href="#__codelineno-31-5"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">ratings</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>[2]</code></li>
+<li>B. <code>[7]</code></li>
+<li>C. <code>[4, 2]</code></li>
+<li>D. <code>IndexOutOfBoundsException</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> <code>remove(2)</code> takes an <code>int</code>: it removes index 2, the 7. <code>remove(Integer.valueOf(4))</code> removes the value 4. Only 2 is left.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-09-data-structures-type-safety/02-keeping-things-in-order-with-lists/">Keeping Things in Order with Lists</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AB" data-section="6" data-several="data-several">
+<p><strong>34.</strong> Which lines compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="n">Stream</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Stream</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="s">"Dune"</span><span class="p">);</span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="n">IntStream</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="na">mapToInt</span><span class="p">(</span><span class="n">String</span><span class="p">::</span><span class="n">length</span><span class="p">);</span><span class="w">            </span><span class="c1">// a</span>
+<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a><span class="n">Stream</span><span class="o">&lt;</span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">IntStream</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">4</span><span class="p">).</span><span class="na">boxed</span><span class="p">();</span><span class="w">         </span><span class="c1">// b</span>
+<a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a><span class="n">IntStream</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">IntStream</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">4</span><span class="p">).</span><span class="na">mapToObj</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">n</span><span class="p">);</span><span class="w">      </span><span class="c1">// c</span>
+<a id="__codelineno-32-5" name="__codelineno-32-5" href="#__codelineno-32-5"></a><span class="n">DoubleStream</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">IntStream</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mi">4</span><span class="p">).</span><span class="na">map</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1.5</span><span class="p">);</span><span class="w">  </span><span class="c1">// d</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>a</code></li>
+<li>B. <code>b</code></li>
+<li>C. <code>c</code></li>
+<li>D. <code>d</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and B.</strong> <code>mapToInt</code> gives an <code>IntStream</code>, and <code>boxed()</code> gives a <code>Stream&lt;Integer&gt;</code>. <code>c</code> fails because <code>mapToObj</code> returns a <code>Stream</code>, and <code>d</code> fails because <code>map</code> on an <code>IntStream</code> must return an <code>int</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-10-data-processing-pipelines/03-number-crunching-with-primitive-streams/">Number Crunching with Primitive Streams</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="3">
+<p><strong>35.</strong> Which lines fail to compile? (<code>java.io.*</code> is imported.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="mi">1</span><span class="p">:</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="mi">2</span><span class="p">:</span><span class="w">     </span><span class="kd">protected</span><span class="w"> </span><span class="n">Object</span><span class="w"> </span><span class="nf">info</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"c"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a><span class="mi">3</span><span class="p">:</span><span class="w">     </span><span class="kt">void</span><span class="w"> </span><span class="nf">load</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">IOException</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a><span class="mi">4</span><span class="p">:</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Movie</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Content</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">play</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a><span class="mi">5</span><span class="p">:</span><span class="w">     </span><span class="kd">public</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">info</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s">"m"</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a><span class="mi">6</span><span class="p">:</span><span class="w">     </span><span class="kt">void</span><span class="w"> </span><span class="nf">load</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">Exception</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 4 only</li>
+<li>B. Lines 4 and 6</li>
+<li>C. Lines 5 and 6</li>
+<li>D. Lines 4, 5 and 6</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> Line 4 narrows <code>public</code> to package access. Line 6 declares a broader checked exception. Line 5 is fine: wider access and a covariant return type.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-06-object-oriented-basics/05-rewriting-what-your-parent-class-does/">Rewriting What Your Parent Class Does</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="2">
+<p><strong>36.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">rating</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">6</span><span class="p">;</span>
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">rating</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">7</span><span class="p">)</span>
+<a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"Top "</span><span class="p">);</span>
+<a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"Pick "</span><span class="p">);</span>
+<a id="__codelineno-34-5" name="__codelineno-34-5" href="#__codelineno-34-5"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"End"</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>Top Pick End</code></li>
+<li>B. <code>Pick End</code></li>
+<li>C. <code>End</code></li>
+<li>D. Does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> There are no braces, so the <code>if</code> controls only the line that prints <code>Top</code>, and <code>6 &gt; 7</code> is <code>false</code>. The <code>Pick</code> line is indented but is not part of the <code>if</code>: it always runs, then <code>End</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-03-control-flow-conditionals/01-choosing-a-path-with-if-else-and-pattern-matching/">Choosing a Path with if, else and Pattern Matching</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="8">
+<p><strong>37.</strong> 1000 tasks call add. What is true about the final value?</p>
+<p>The imports are left out.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">volatile</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">views</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>
+<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a><span class="kt">void</span><span class="w"> </span><span class="nf">add</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">views</span><span class="o">++</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>
+<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a><span class="c1">// pool of 20 threads, all on the same object</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Always 1000</li>
+<li>B. It can be less than 1000</li>
+<li>C. It can be more than 1000</li>
+<li>D. It does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>views++</code> reads, then writes. Two threads can read the same value, and one view is lost. <code>volatile</code> doesn't prevent it.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-13-multithreading-parallelism/03-when-threads-share-the-same-data/">Java Thread Safety: synchronized, Atomic and Locks</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="9">
+<p><strong>38.</strong> We save new Movie() in a file, then we read it. What is title + year?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="kd">class</span> <span class="nc">Movie</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">Serializable</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a><span class="w">    </span><span class="n">String</span><span class="w"> </span><span class="n">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Up"</span><span class="p">;</span>
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="w">    </span><span class="kd">transient</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">year</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2009</span><span class="p">;</span>
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a><span class="w">    </span><span class="n">Movie</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Dune"</span><span class="p">;</span><span class="w"> </span><span class="n">year</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2021</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>Dune2021</code></li>
+<li>B. <code>Dune0</code></li>
+<li>C. <code>Up2009</code></li>
+<li>D. <code>null0</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>title</code> was saved with the value Dune. <code>year</code> is transient, and no initializer or constructor runs, so it's 0.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-14-file-stream-operations/05-saving-whole-objects-to-a-file/">Saving Whole Objects to a File</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="5">
+<p><strong>39.</strong> What happens when this code runs?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">shows</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">String</span><span class="o">[</span><span class="mi">3</span><span class="o">]</span><span class="p">;</span>
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a><span class="n">shows</span><span class="o">[</span><span class="mi">0</span><span class="o">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Dune"</span><span class="p">;</span>
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">shows</span><span class="p">.</span><span class="na">length</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">shows</span><span class="o">[</span><span class="mi">2</span><span class="o">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="p">);</span>
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">shows</span><span class="o">[</span><span class="mi">3</span><span class="o">]</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>3 null null</code></li>
+<li>B. <code>1 null</code>, then an exception</li>
+<li>C. <code>3 null</code>, then an exception</li>
+<li>D. Does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> <code>length</code> counts the slots: <code>3</code>. Index <code>2</code> was never set, so it prints <code>null</code>. Index <code>3</code> is past the last index (<code>2</code>): the code compiles, and <code>ArrayIndexOutOfBoundsException</code> is thrown at runtime.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-04-essential-java-libraries/04-storing-many-values-with-java-arrays/">Storing Many Values with Java Arrays</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AC" data-section="6" data-several="data-several">
+<p><strong>40.</strong> Which lines compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="n">Optional</span><span class="o">&lt;</span><span class="n">Double</span><span class="o">&gt;</span><span class="w"> </span><span class="n">opt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Optional</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="mf">4.5</span><span class="p">);</span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a><span class="n">opt</span><span class="p">.</span><span class="na">orElse</span><span class="p">(</span><span class="mf">0.0</span><span class="p">);</span><span class="w">                                     </span><span class="c1">// a</span>
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a><span class="n">opt</span><span class="p">.</span><span class="na">orElseGet</span><span class="p">(()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalStateException</span><span class="p">());</span><span class="w">    </span><span class="c1">// b</span>
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a><span class="n">opt</span><span class="p">.</span><span class="na">orElseThrow</span><span class="p">(()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalStateException</span><span class="p">());</span><span class="w">  </span><span class="c1">// c</span>
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a><span class="n">opt</span><span class="p">.</span><span class="na">orElseThrow</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">IllegalStateException</span><span class="p">());</span><span class="w">        </span><span class="c1">// d</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>a</code></li>
+<li>B. <code>b</code></li>
+<li>C. <code>c</code></li>
+<li>D. <code>d</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and C.</strong> <code>a</code> gives a <code>Double</code> plan B, and <code>c</code> passes a <code>Supplier</code> of an exception. <code>b</code> fails because <code>orElseGet</code> needs a <code>Supplier&lt;Double&gt;</code>, and <code>d</code> fails because <code>orElseThrow</code> takes a <code>Supplier</code>, not an exception.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-10-data-processing-pipelines/01-saying-no-result-safely-with-optional/">Saying No Result Safely with Optional</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="1">
+<p><strong>41.</strong> What does this code print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">season</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a><span class="n">String</span><span class="w"> </span><span class="n">ep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"5"</span><span class="p">;</span>
+<a id="__codelineno-39-3" name="__codelineno-39-3" href="#__codelineno-39-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="mi">1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">season</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ep</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">season</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>3521</code></li>
+<li>B. <code>12521</code></li>
+<li>C. <code>11</code></li>
+<li>D. <code>35</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> From left to right: <code>1 + 2</code> is <code>3</code> (two numbers). Then <code>3 + "5"</code> is concatenation, giving <code>"35"</code>, and every later <code>+</code> joins too: <code>"352"</code>, then <code>"3521"</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-04-essential-java-libraries/01-shaping-text-with-java-strings/">Shaping Text with Java Strings</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AC" data-section="6" data-several="data-several">
+<p><strong>42.</strong> Which types can fill the blank? (Choose all that apply.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="kt">double</span><span class="w"> </span><span class="n">price</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">15.99</span><span class="p">;</span>
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a><span class="n">______________</span><span class="w"> </span><span class="n">toCents</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="n">p</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
+<a id="__codelineno-40-3" name="__codelineno-40-3" href="#__codelineno-40-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">toCents</span><span class="p">.</span><span class="na">applyAsInt</span><span class="p">(</span><span class="n">price</span><span class="p">));</span><span class="w">   </span><span class="c1">// 1599</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>DoubleToIntFunction</code></li>
+<li>B. <code>DoubleFunction&lt;Integer&gt;</code></li>
+<li>C. <code>ToIntFunction&lt;Double&gt;</code></li>
+<li>D. <code>IntFunction&lt;Double&gt;</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and C.</strong> Both have <code>applyAsInt()</code>: A takes a <code>double</code>, C a <code>Double</code> (the price is autoboxed). B and D use <code>apply()</code>, and D expects an <code>int</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-08-functional-programming/">Part 8 · Functional Programming</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="C" data-section="7">
+<p><strong>43.</strong> The module <code>tv</code> requires <code>adc.player</code>, and the JAR files are in the folder <code>mods</code>. Which command creates a small Java runtime?</p>
+<div class="exam-options">
+<ul>
+<li>A. <code>jmod create -p mods --output mini</code></li>
+<li>B. <code>jdeps -p mods --output mini</code></li>
+<li>C. <code>jlink -p mods --add-modules tv --output mini</code></li>
+<li>D. <code>jar -cf mini -p mods tv</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>C.</strong> <code>jlink</code> takes the module path, the modules to add and the output folder. It follows each <code>requires</code>, so <code>adc.player</code> comes too.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-12-java-module-system/06-look-inside-any-module/">Java Module Tools: describe-module, jdeps, jmod and jlink</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="10">
+<p><strong>44.</strong> add_tax doubles an INOUT price. What does it print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="kd">var</span><span class="w"> </span><span class="n">sql</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"{call add_tax(?)}"</span><span class="p">;</span>
+<a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a><span class="k">try</span><span class="w"> </span><span class="p">(</span><span class="kd">var</span><span class="w"> </span><span class="n">cs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">conn</span><span class="p">.</span><span class="na">prepareCall</span><span class="p">(</span><span class="n">sql</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a><span class="w">    </span><span class="n">cs</span><span class="p">.</span><span class="na">setInt</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">50</span><span class="p">);</span>
+<a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a><span class="w">    </span><span class="n">cs</span><span class="p">.</span><span class="na">registerOutParameter</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">Types</span><span class="p">.</span><span class="na">INTEGER</span><span class="p">);</span>
+<a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a><span class="w">    </span><span class="n">cs</span><span class="p">.</span><span class="na">execute</span><span class="p">();</span>
+<a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">cs</span><span class="p">.</span><span class="na">getInt</span><span class="p">(</span><span class="mi">1</span><span class="p">));</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>50</code></li>
+<li>B. <code>100</code></li>
+<li>C. It doesn't compile</li>
+<li>D. <code>SQLException</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> INOUT needs a setter and a registration, with the same number. Then the new value is read from the statement.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-15-database-connectivity/06-running-code-that-lives-in-the-database/">Running Code That Lives in the Database</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="AD" data-section="1" data-several="data-several">
+<p><strong>45.</strong> Which lines compile? (Choose two.)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">seats</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w">                              </span><span class="c1">// line 1</span>
+<a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">seats</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span><span class="w">                  </span><span class="c1">// line 2</span>
+<a id="__codelineno-42-3" name="__codelineno-42-3" href="#__codelineno-42-3"></a><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">seats</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="s">"Many"</span><span class="p">;</span><span class="w">             </span><span class="c1">// line 3</span>
+<a id="__codelineno-42-4" name="__codelineno-42-4" href="#__codelineno-42-4"></a><span class="n">String</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">seats</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"Big"</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="s">"Small"</span><span class="p">;</span><span class="w">         </span><span class="c1">// line 4</span>
+<a id="__codelineno-42-5" name="__codelineno-42-5" href="#__codelineno-42-5"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="n">seats</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="s">"Many"</span><span class="p">);</span><span class="w">   </span><span class="c1">// line 5</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. Line 2</li>
+<li>B. Line 3</li>
+<li>C. Line 4</li>
+<li>D. Line 5</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A and D.</strong> Line 2 has a <code>boolean</code> condition and two <code>int</code> values. On line 5, <code>print</code> accepts both the <code>int</code> and the <code>String</code>. Line 3 assigns a possible <code>String</code> to an <code>int</code>, and line 4 uses an <code>int</code> as the condition.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-02-expressions-computations/06-picking-one-of-two-values-in-a-single-line/">Picking One of Two Values in a Single Line</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="D" data-section="7">
+<p><strong>46.</strong> Only the module <code>adc.json</code> may read the private fields of the package <code>adc.model</code> by reflection. Which line do you write?</p>
+<div class="exam-options">
+<ul>
+<li>A. <code>exports adc.model;</code></li>
+<li>B. <code>exports adc.model to adc.json;</code></li>
+<li>C. <code>opens adc.model;</code></li>
+<li>D. <code>opens adc.model to adc.json;</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>D.</strong> <code>exports</code> never gives access to private fields. <code>opens</code> allows reflection, and <code>to</code> limits it to one module.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-12-java-module-system/04-choosing-what-your-module-shares/">Java Modules: exports to, requires transitive and opens</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="3">
+<p><strong>47.</strong> Which of these method declarations compile?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a><span class="kt">void</span><span class="w"> </span><span class="nf">a</span><span class="p">(</span><span class="n">String</span><span class="p">...</span><span class="w"> </span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a><span class="kt">void</span><span class="w"> </span><span class="nf">b</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="p">...</span><span class="w"> </span><span class="n">s</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a><span class="kt">void</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="kt">int</span><span class="p">...</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="p">...</span><span class="w"> </span><span class="n">s</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a><span class="kt">void</span><span class="w"> </span><span class="nf">d</span><span class="p">(</span><span class="n">String</span><span class="p">...</span><span class="w"> </span><span class="n">s</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. b and d</li>
+<li>B. d only</li>
+<li>C. a, b and d</li>
+<li>D. All four</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> A varargs parameter must be the only one and the last one. <code>b</code> has a regular <code>int</code> first and the varargs last, and <code>d</code> has a single varargs. <code>a</code> puts its varargs before the <code>int</code>, and <code>c</code> declares two varargs parameters.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-05-functions-parameters/03-passing-any-number-of-values-with-varargs/">Passing Any Number of Values with Varargs</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="6">
+<p><strong>48.</strong> What does this print?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a><span class="n">Function</span><span class="o">&lt;</span><span class="n">Integer</span><span class="p">,</span><span class="w"> </span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">addAds</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
+<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a><span class="n">Function</span><span class="o">&lt;</span><span class="n">Integer</span><span class="p">,</span><span class="w"> </span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">half</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a><span class="n">Function</span><span class="o">&lt;</span><span class="n">Integer</span><span class="p">,</span><span class="w"> </span><span class="n">Integer</span><span class="o">&gt;</span><span class="w"> </span><span class="n">plan</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="n">addAds</span><span class="p">.</span><span class="na">compose</span><span class="p">(</span><span class="n">half</span><span class="p">);</span>
+<a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">plan</span><span class="p">.</span><span class="na">apply</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">addAds</span><span class="p">.</span><span class="na">andThen</span><span class="p">(</span><span class="n">half</span><span class="p">).</span><span class="na">apply</span><span class="p">(</span><span class="mi">60</span><span class="p">));</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>35 40</code></li>
+<li>B. <code>40 35</code></li>
+<li>C. <code>70 35</code></li>
+<li>D. <code>40 40</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>compose</code> runs <code>half</code> first: 60 / 2 = 30, + 10 = 40. <code>andThen</code> runs <code>addAds</code> first: 60 + 10 = 70, / 2 = 35.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-08-functional-programming/04-the-ready-made-lambda-toolkit/">The Ready-Made Lambda Toolkit</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="A" data-section="3">
+<p><strong>49.</strong> What does <code>new Player().quality()</code> return?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a><span class="kd">interface</span> <span class="nc">Mobile</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">quality</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">720</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a><span class="kd">interface</span> <span class="nc">SmartTv</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">quality</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">2160</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-45-3" name="__codelineno-45-3" href="#__codelineno-45-3"></a><span class="kd">class</span> <span class="nc">Player</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">Mobile</span><span class="p">,</span><span class="w"> </span><span class="n">SmartTv</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-45-4" name="__codelineno-45-4" href="#__codelineno-45-4"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">quality</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-45-5" name="__codelineno-45-5" href="#__codelineno-45-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">Mobile</span><span class="p">.</span><span class="na">super</span><span class="p">.</span><span class="na">quality</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. 721</li>
+<li>B. 2161</li>
+<li>C. 2880</li>
+<li>D. Does not compile</li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>A.</strong> The override removes the ambiguity, so the code compiles (not D). <code>Mobile.super.quality()</code> calls the <code>Mobile</code> version, which returns 720, plus 1. The <code>SmartTv</code> version is never called (not B).</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-07-interfaces-abstract-types/01-contracts-your-classes-promise-to-keep/">Contracts Your Classes Promise to Keep</a></p>
+</details>
+</div>
+<div class="exam-q" data-key="B" data-section="3">
+<p><strong>50.</strong> What is the output?</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">StreamingApp</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a><span class="w">        </span><span class="kd">final</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">MAX_STREAMS</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span>
+<a id="__codelineno-46-4" name="__codelineno-46-4" href="#__codelineno-46-4"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">current</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MAX_STREAMS</span><span class="p">;</span>
+<a id="__codelineno-46-5" name="__codelineno-46-5" href="#__codelineno-46-5"></a><span class="w">        </span><span class="n">current</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+<a id="__codelineno-46-6" name="__codelineno-46-6" href="#__codelineno-46-6"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">current</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" / "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">MAX_STREAMS</span><span class="p">);</span>
+<a id="__codelineno-46-7" name="__codelineno-46-7" href="#__codelineno-46-7"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-46-8" name="__codelineno-46-8" href="#__codelineno-46-8"></a><span class="p">}</span>
+</code></pre></div>
+<div class="exam-options">
+<ul>
+<li>A. <code>5 / 5</code></li>
+<li>B. <code>3 / 5</code></li>
+<li>C. Compilation error</li>
+<li>D. <code>3 / 3</code></li>
+</ul>
+</div>
+<details class="success">
+<summary>Answer</summary>
+<p><strong>B.</strong> <code>current</code> starts with a copy of <code>5</code>, then is reassigned to <code>3</code>. That's allowed: <code>current</code> isn't final. <code>MAX_STREAMS</code> is never reassigned and stays <code>5</code>.</p>
+<p>📖 Review the lesson: <a href="../../../../java-se/java-17/part-01-java-fundamentals/07-declaring-variables/">Declaring Variables</a></p>
+</details>
+</div>
+</div>
+<p><a href="../../">← All exams and questions</a></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../" class="md-footer__link md-footer__link--prev" aria-label="Previous: OCP 1Z0-829 (Java SE 17) Exam Prep">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                OCP 1Z0-829 (Java SE 17) Exam Prep
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../exam-2/" class="md-footer__link md-footer__link--next" aria-label="Next: Practice Exam 2">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Practice Exam 2
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 ADC with Mounir — Architect · Design · Code · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.youtube.com/@ADCWithMounir" target="_blank" rel="noopener" title="ADC with Mounir on YouTube" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://x.com/ADCWithMounir" target="_blank" rel="noopener" title="ADC with Mounir on X" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/adcwithmounir" target="_blank" rel="noopener" title="ADC with Mounir on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.indexes", "navigation.tabs", "navigation.tabs.sticky", "navigation.path", "navigation.prune", "navigation.footer", "navigation.top", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../../javascripts/exam.js" defer></script>
+      
+    
+  </body>
+</html>

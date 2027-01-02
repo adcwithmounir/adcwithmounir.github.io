@@ -1,0 +1,132 @@
+/* Responsive 16:9 YouTube embed */
+.video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.5em 0;
+}
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Brand: dark header, green accent (from the ADC logo) */
+:root {
+  --md-primary-fg-color: #0d1117;
+  --md-primary-fg-color--light: #161b22;
+  --md-primary-fg-color--dark: #010409;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #2ecc71;
+}
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #1e8e4e;
+}
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0d1117;
+  --md-typeset-a-color: #2ecc71;
+}
+.md-header__button.md-logo img { height: 1.8rem; }
+
+/* Header: the site name links to the home page (hooks/header.py) and stays when scrolling, instead of the page title */
+.site-name:is(:hover, :focus-visible) { color: var(--md-accent-fg-color); }
+.md-header__title--active .md-header__topic:first-child { z-index: 0; pointer-events: auto; opacity: 1; transform: none; }
+.md-header__title .md-header__topic + .md-header__topic { display: none; }
+
+/* Titles: readable, not light grey */
+.md-typeset h1 { color: var(--md-default-fg-color); font-weight: 700; letter-spacing: -.01em; }
+.md-typeset h2 { font-weight: 600; }
+
+/* Home: introduction and its two buttons */
+.md-typeset .hero {
+  background: #0d1117; color: #e6edf3;
+  border: 1px solid #30363d; border-radius: 12px;
+  padding: clamp(1.4rem, 5vw, 3rem) clamp(1.1rem, 5vw, 3rem);
+}
+.md-typeset .hero h1 { color: #fff; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.15; margin: 0 0 .8rem; }
+.md-typeset .hero h1 .headerlink { display: none; }
+.md-typeset .hero p { max-width: 34rem; font-size: .9rem; margin: 0 0 1.2rem; }
+.md-typeset .hero p:last-child { max-width: none; display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
+.md-typeset .hero .md-button { margin: 0; color: #fff; border-color: #6e7681; text-align: center; }
+.md-typeset .hero .md-button--primary { background: #2ecc71; border-color: #2ecc71; color: #06210f; }
+.md-typeset .hero .md-button:is(:hover, :focus) { background: #fff; border-color: #fff; color: #0d1117; }
+
+/* Home: one card per course, the whole card is the link */
+.md-typeset .courses { display: grid; gap: .8rem; }
+@media (min-width: 38em) { .md-typeset .courses { grid-template-columns: 1fr 1fr; } }
+.md-typeset .courses p { display: contents; }
+.md-typeset .courses a {
+  display: flex; flex-direction: column; gap: .25rem; padding: 1rem 1.1rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .courses br { display: none; }
+.course-l, .course-m { font-size: .68rem; color: var(--md-default-fg-color--light); }
+.course-t { font-size: 1rem; font-weight: 700; color: var(--md-typeset-a-color); }
+.course-d { font-size: .8rem; line-height: 1.5; }
+.course-m { margin-top: auto; padding-top: .3rem; }
+
+/* Lists of lessons (hooks/lessons.py): the whole row is the link */
+.md-typeset .lessons ul { list-style: none; margin: 1rem 0 !important; padding: 0; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .lessons ul li { margin: 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .lessons li > a, .lesson-soon {
+  display: flex; align-items: center; gap: .8rem; min-height: 2.4rem; padding: .5rem .4rem;
+  color: var(--md-default-fg-color);
+}
+.lesson-n { flex: none; min-width: 1.2rem; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; color: var(--md-default-fg-color--light); }
+.lesson-t { flex: 1; min-width: 0; font-weight: 600; line-height: 1.35; }
+.lesson-m { flex: none; font-size: .68rem; color: var(--md-default-fg-color--light); }
+.md-typeset details:has(.lessons) { font-size: .8rem; }
+.lesson-soon .lesson-t { font-weight: 400; color: var(--md-default-fg-color--light); }
+:is(.md-typeset .lessons li > a, .md-typeset .courses a):is(:hover, :focus-visible) { background: var(--md-code-bg-color); }
+.md-typeset .lessons li > a:hover .lesson-t { color: var(--md-typeset-a-color); }
+
+.video-pending { padding: .8rem 1rem; border-radius: 8px; background: var(--md-code-bg-color); }
+
+/* Practice exams (javascripts/exam.js) */
+.js .exam:not(.is-ready) { visibility: hidden; }
+.exam { scroll-margin-top: 6rem; }
+.exam [hidden] { display: none !important; }
+.exam:not([data-mode="start"]) .exam-start, .exam:not([data-mode="run"]) :is(.exam-bar, .exam-confirm, .exam-nav, .exam-grid),
+.exam:not([data-mode="review"]) .exam-result, .exam[data-mode="start"] .exam-q, .exam[data-mode="run"] .exam-q details { display: none; }
+.exam-bar { position: sticky; top: 4.8rem; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .8rem;
+  padding: .5rem 0; background: var(--md-default-bg-color); border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.exam-clock { font-size: 1.1rem; font-variant-numeric: tabular-nums; min-width: 3.5rem; }
+.exam-clock.is-late { color: #d32f2f; }
+[data-md-color-scheme="slate"] .exam-clock.is-late { color: #ff8a80; }
+.md-typeset .exam .md-button { padding: .4em 1em; white-space: nowrap; color: var(--md-default-fg-color); border-color: var(--md-default-fg-color--light); }
+.md-typeset .exam .md-button:is(:hover, :focus-visible) { background: #1e8e4e; border-color: #1e8e4e; color: #fff; }
+.md-typeset .exam .md-button:disabled { opacity: .35; cursor: default; pointer-events: none; }
+.md-typeset .exam .md-button--primary { background: #1e8e4e; border-color: #1e8e4e; color: #fff; }
+.exam-confirm { padding: .2rem 1rem 1rem; margin: .8rem 0; border-radius: 8px; background: var(--md-code-bg-color); }
+.exam-confirm button { margin-right: .5rem; }
+.exam-mark { text-align: center; line-height: 1.3; }
+.exam-nav { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: 1.5rem 0; }
+.exam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.2rem, 1fr)); gap: .3rem; margin-bottom: 2rem; }
+.exam-grid button { height: 2rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: 6px; cursor: pointer; color: var(--md-default-fg-color); font-variant-numeric: tabular-nums; }
+.exam-grid .is-answered { background: #1e8e4e; border-color: #1e8e4e; color: #fff; }
+.exam-grid .is-marked { box-shadow: inset 0 -.25rem #f5a623; }
+.exam-grid .is-current { outline: 2px solid var(--md-default-fg-color); outline-offset: 1px; }
+.md-typeset .exam.is-ready .exam-options ul { list-style: none; margin: 0; padding: 0; }
+.md-typeset .exam.is-ready .exam-options li { margin: .4rem 0; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 8px; }
+.exam-options label { display: flex; align-items: baseline; gap: .6rem; padding: .5rem .8rem; cursor: pointer; }
+.exam-options label span { min-width: 0; overflow-wrap: anywhere; }
+.exam-options li:has(input:checked) { background: var(--md-code-bg-color); }
+.exam input { accent-color: #1e8e4e; }
+.exam[data-mode="review"] .exam-options label { cursor: default; }
+.md-typeset .exam .exam-options li.is-key { border-color: #1e8e4e; border-width: 2px; }
+.md-typeset .exam .exam-options li.is-miss { border-color: #d32f2f; border-width: 2px; }
+.exam[data-mode="review"] .exam-q { padding: 1rem 0; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.exam-verdict { font-weight: 700; }
+.is-right .exam-verdict, .exam-score.is-pass strong { color: var(--md-typeset-a-color); }
+.is-wrong .exam-verdict { color: #d32f2f; }
+[data-md-color-scheme="slate"] .is-wrong .exam-verdict { color: #ff8a80; }
+.md-typeset .exam-score { font-size: 1.1rem; font-weight: 600; }
+.exam-score strong { font-size: 2.2rem; margin-right: .4rem; }
+.md-typeset .exam-result table { display: table; width: 100%; }
+.md-typeset .exam-result :is(th, td):last-child { text-align: right; white-space: nowrap; min-width: 0; }
+.exam-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin: 1rem 0; }
+@media (max-width: 76.2344em) { .exam-bar { top: 2.4rem; } }
